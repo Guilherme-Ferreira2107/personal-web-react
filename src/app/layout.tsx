@@ -7,16 +7,18 @@ const geistSans = Geist({
   variable: "--font-geist-sans",
   subsets: ["latin"],
   display: "swap",
+  adjustFontFallback: false,
 });
 
 const geistMono = Geist_Mono({
   variable: "--font-geist-mono",
   subsets: ["latin"],
   display: "swap",
+  adjustFontFallback: false,
 });
 
 export const metadata: Metadata = {
-  title: "Guilherme Santos | Fullstack Developer",
+  title: "Guilherme Santos | Tech Lead e Desenvolvedor Fullstack com IA",
   description:
     "Portfólio de Guilherme Santos - Desenvolvedor Fullstack especializado em React, Next.js, Node.js e soluções escaláveis.",
   keywords: [
@@ -33,7 +35,7 @@ export const metadata: Metadata = {
   creator: "Guilherme Santos",
   publisher: "Guilherme Santos",
   openGraph: {
-    title: "Guilherme Santos | Fullstack Developer",
+    title: "Guilherme Santos | Tech Lead e Desenvolvedor Fullstack com IA",
     description:
       "Portfólio de Guilherme Santos - Desenvolvedor Fullstack especializado em React, Next.js, Node.js e soluções escaláveis.",
     url: "https://guilhermesantos.surge.sh",
@@ -51,7 +53,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Guilherme Santos | Fullstack Developer",
+    title: "Guilherme Santos | Tech Lead e Desenvolvedor Fullstack com IA",
     description:
       "Portfólio de Guilherme Santos - Desenvolvedor Fullstack especializado em React, Next.js, Node.js e soluções escaláveis.",
     images: ["https://guilhermesantos.surge.sh/preview.png"],

@@ -34,8 +34,8 @@ export function Portfolio() {
       logo: printM3,
       title: "M3 Digital Solutions",
       description:
-        "Site para captação de usuários interessados em estampas personalizadas.",
-      url: "https://silkestampa.vercel.app/",
+        "Site da minha empresa de sites, automações e soluções com IA para pequenas e médias empresas. Next.js, otimizado para Core Web Vitals e SEO.",
+      url: "https://www.m3solucoesdigitais.com",
       link: "VISITAR PÁGINA",
     },
     {
@@ -48,10 +48,10 @@ export function Portfolio() {
     },
     {
       logo: printAd,
-      title: "Assembléia de Deus - Promessas",
+      title: "Assembleia de Deus - Promessas",
       description:
         "WebSite para captação de pessoas com necessidades espirituais.",
-      url: "https://ad-promessas-zs.vercel.app/",
+      url: "https://promessaszonasul.com.br/",
       link: "VISITAR PÁGINA",
     },
     {

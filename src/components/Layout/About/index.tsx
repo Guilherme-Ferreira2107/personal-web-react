@@ -39,25 +39,19 @@ export const About: React.FC = () => {
       <ContentAbout ref={ref}>
         <div>
           <p className={inView ? "animation" : ""}>
-            Olá, prazer em conhecer você!
+            Desenvolvedor há mais de 14 anos, hoje Tech Lead do time de
+            inovação com IA na Lello, onde trabalho com LLMs, RAG, MCP e
+            agentes.
             <br />
             <br />
-            Me chamo Guilherme e sou desenvolvedor web e mobile
-            <br />
-            <span>
-              {"["}ReactJS/NextJs, React Native, Angular 8+, NodeJS/NestJS{"]"}
-            </span>
+            <span>{"["}React, Next.js, TypeScript, Node.js e NestJS{"]"}</span>
             <br />
             <br />
-            Desde 2012, venho estudando e aplicando todo o conhecimento
-            <br />
-            adquirido em construções de aplicações web e mobile no meu
-            cotidiano.
+            Já atuei na BRQ (Banco BV), no Grupo Boticário e na Virta.
             <br />
             <br />
-            Trago comigo não apenas as experiências de grandes <br />
-            projetos e seus mais diversos segmentos, mas também <br />
-            carinho por cada linha de código.
+            Também sou fundador da M3 Digital Solutions, onde crio sites,
+            automações e atendentes com IA para pequenas e médias empresas.
           </p>
         </div>
 

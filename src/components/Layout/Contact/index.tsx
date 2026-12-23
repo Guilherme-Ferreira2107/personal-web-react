@@ -37,7 +37,7 @@ export const Contact = () => {
         <ContentContacts className={inView ? "animation" : ""}>
           <h4>Retornarei o contato em até 24 horas.</h4>
           <p>
-            <em>Contact us and we will get back to you within 24 hours.</em>
+            <em>Me mande uma mensagem e respondo em até 24 horas.</em>
           </p>
           <br />
           <p>
@@ -53,12 +53,23 @@ export const Contact = () => {
           </a>
 
           <a
-            href="mailto:guilhermerferreira2107@gmail.com"
+            href="mailto:guilhermeferreira2107@gmail.com"
             target="_blank"
             rel="noopener noreferrer"
           >
             guilhermeferreira2107@gmail.com <RiMailOpenLine />
           </a>
+
+          <small>
+            Precisa de site ou automação com IA para sua empresa?{" "}
+            <a
+              href="https://www.m3solucoesdigitais.com"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Fale com a M3
+            </a>
+          </small>
         </ContentContacts>
       </ContentContact>
     </WrapperContact>
