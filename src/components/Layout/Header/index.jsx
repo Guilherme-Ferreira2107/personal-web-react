@@ -14,8 +14,8 @@ import { paletas } from "@/styles/theme";
 
 export function Header({ toggleTheme, isDarkTheme }) {
   const [offset, setOffset] = useState(0);
-  const [classScroll, setClassScroll] = useState("");
   const [toogleMenu, setToogleMenu] = useState(false);
+  const classScroll = offset > 0 ? "scroll-active" : "";
 
   useEffect(() => {
     const onScroll = () => setOffset(window.pageYOffset);
@@ -24,10 +24,6 @@ export function Header({ toggleTheme, isDarkTheme }) {
     window.addEventListener("scroll", onScroll, { passive: true });
     return () => window.removeEventListener("scroll", onScroll);
   }, []);
-
-  useEffect(() => {
-    setClassScroll(offset > 0 ? "scroll-active" : "");
-  }, [offset]);
 
   const applyChanges = () => {
     toggleTheme();
